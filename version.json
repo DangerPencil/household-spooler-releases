@@ -1,0 +1,7 @@
+{
+  "versionCode": 7,
+  "versionName": "1.0.0",
+  "notes": "First release: send 3D print requests, see the queue, calendar and history, and get notified when things change.",
+  "apkUrl": "https://github.com/DangerPencil/household-spooler-releases/releases/download/v1.0.0/HouseholdSpooler-1.0.0.apk",
+  "sha256": "f796e97a8b8576de04c61936578562785d5aaf700de032535f17d3149242e133"
+}
